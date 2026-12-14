@@ -127,6 +127,8 @@
                         <option value="1) IFOOD">1) IFOOD</option>
                         <option value="2) APP/SITE">2) APP/SITE</option>
                         <option value="3) MARKETPLACE">3) MARKETPLACE</option>
+                        <option value="4) TIKTOK SHOP">4) TIKTOK SHOP</option>
+                        <option value="5) SHOPEE">5) SHOPEE</option>
                     </select>
                 </div>
                 <div class="grid grid-cols-2 gap-3">
@@ -203,6 +205,8 @@
             { id: "1) IFOOD", nome: "1) IFOOD" },
             { id: "2) APP/SITE", nome: "2) APP/SITE" },
             { id: "3) MARKETPLACE", nome: "3) MARKETPLACE" },
+            { id: "4) TIKTOK SHOP", nome: "4) TIKTOK SHOP" },
+            { id: "5) SHOPEE", nome: "5) SHOPEE" },
             { id: "CONSOLIDADO", nome: "CONSOLIDADO (TOTAL)" },
             { id: "CONSOLIDADO_LADO_A_LADO", nome: "📊 CONSOLIDADO LADO A LADO" }
         ];
@@ -465,7 +469,7 @@
             if (canalAtivo === "CONSOLIDADO") {
                 badgeContainer.innerText = "Base A.V.: Receita Líquida Consolidada (100%)";
             } else if (canalAtivo === "CONSOLIDADO_LADO_A_LADO") {
-                badgeContainer.innerText = "Visão Lado a Lado: IFOOD | APP/SITE | MARKETPLACE | CONSOLIDADO";
+                badgeContainer.innerText = "Visão Lado a Lado: IFOOD | APP/SITE | MARKETPLACE | TIKTOK SHOP | SHOPEE | CONSOLIDADO";
             } else {
                 badgeContainer.innerText = "Base A.V.: Receita Líquida do Canal (100%)";
             }
@@ -476,10 +480,14 @@
 
             if (canalAtivo === "CONSOLIDADO_LADO_A_LADO") {
                 let theadHtml = '<th class="py-3 px-4 min-w-[240px] coluna-fixa bg-slate-100">Estrutura da DRE</th>';
-                const canaisComparacao = ["1) IFOOD", "2) APP/SITE", "3) MARKETPLACE", "CONSOLIDADO"];
+                const canaisComparacao = ["1) IFOOD", "2) APP/SITE", "3) MARKETPLACE", "4) TIKTOK SHOP", "5) SHOPEE", "CONSOLIDADO"];
                 const rotulosCurtos = {
-                    "1) IFOOD": "IFOOD", "2) APP/SITE": "APP/SITE", 
-                    "3) MARKETPLACE": "MARKETPLACE", "CONSOLIDADO": "TOTAL GERAL"
+                    "1) IFOOD": "IFOOD",
+                    "2) APP/SITE": "APP/SITE",
+                    "3) MARKETPLACE": "MARKETPLACE",
+                    "4) TIKTOK SHOP": "TIKTOK SHOP",
+                    "5) SHOPEE": "SHOPEE",
+                    "CONSOLIDADO": "TOTAL GERAL"
                 };
 
                 canaisComparacao.forEach(idC => {
